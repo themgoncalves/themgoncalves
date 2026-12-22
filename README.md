@@ -1,17 +1,29 @@
-<h1>Marcos G. Souza</h1>
+<img alt="Marcos G. Souza, Engineering Leader and Software Architect with a track record of reliable delivery and team leadership" src="./resources/themgoncalves-cli.svg" width="100%">
 
-<p>
-Engineering Leader and Software Architect with 16+ years of experience turning complex product and platform challenges into reliable, scalable software.
+<p align="center">
+  <strong>I build and scale engineering teams that deliver reliably while staying technically strong.</strong>
+</p>
+
+<p align="center">
+  <code>ENGINEERING LEADERSHIP</code>&nbsp;&nbsp;
+  <code>PLATFORM EVOLUTION</code>&nbsp;&nbsp;
+  <code>RELIABLE DELIVERY</code>
 </p>
 
 <p>
-I care about software that is simple to use, hard to misuse, easy to evolve, and strong enough to support real products at scale.
+Engineering leader and software architect with 16+ years of experience across SaaS, industrial IoT, e-commerce, B2B/B2C, and live streaming. I operate across engineering leadership and technical execution, connecting architecture, platform evolution, delivery strategy, and engineering operations to measurable business outcomes.
 </p>
 
-<p>
-<strong>I build the tools I wish existed.</strong>
+<p align="center">
+  <code>PREPARING</code>&nbsp; CompTIA Security+
 </p>
 
-<p>
-Building <a href="https://github.com/the-cookbook">The Cookbook</a> · Founder of <a href="https://overctrl.com">OverCtrl</a> · Writing at <a href="https://blog.overctrl.com/">OverCtrl Blog</a>
+<p align="center">
+  <a href="https://overctrl.com"><strong>OVERCTRL</strong></a>
+  &nbsp;&nbsp;/&nbsp;&nbsp;
+  <a href="https://github.com/the-cookbook"><strong>THE COOKBOOK</strong></a>
+  &nbsp;&nbsp;/&nbsp;&nbsp;
+  <a href="https://blog.overctrl.com/"><strong>WRITING</strong></a>
+  &nbsp;&nbsp;/&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/themgoncalves/"><strong>LINKEDIN</strong></a>
 </p>

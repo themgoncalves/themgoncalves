@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1050" height="620" viewBox="0 0 1050 620" role="img" aria-labelledby="title description">
+  <title id="title">Marcos G. Souza engineering control plane</title>
+  <desc id="description">A monochrome terminal window showing the CLI profile of Marcos G. Souza, Engineering Leader and Software Architect. It summarizes his experience, organizational scope, delivery impact, current projects, and CompTIA Security+ preparation.</desc>
+
+  <style>
+    text { text-rendering: geometricPrecision; white-space: pre; }
+    .display {
+      font-family: D-DIN, "Arial Narrow", "Helvetica Neue", Arial, sans-serif;
+      font-weight: 400;
+    }
+    .mono {
+      font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
+    }
+    .window-title { fill: #a7acb4; font-size: 12px; }
+    .prompt { fill: #f4f4f6; font-size: 14px; }
+    .command { fill: #a7acb4; font-size: 14px; }
+    .brand { fill: #ffffff; font-size: 32px; letter-spacing: 8px; }
+    .brand-bold { font-weight: 700; }
+    .tagline { fill: #858a92; font-size: 12px; letter-spacing: 2.2px; }
+    .rule { fill: #343840; font-size: 13px; }
+    .section { fill: #f0f0f7; font-size: 13px; letter-spacing: 2.2px; }
+    .key { fill: #70757e; font-size: 14px; }
+    .value { fill: #d7d9de; font-size: 14px; }
+    .metric { fill: #ffffff; font-size: 24px; }
+    .metric-unit { font-size: 14px; letter-spacing: 1.2px; }
+    .metric-label { fill: #737881; font-size: 11px; letter-spacing: 1.2px; }
+    .status { fill: #a7acb4; font-size: 11px; letter-spacing: 1.4px; }
+    .window-shell {
+      opacity: 0;
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: window-in 0.72s cubic-bezier(0.16, 1, 0.3, 1) 0.08s forwards;
+    }
+    .cursor { animation: blink 1.08s steps(1, end) infinite; }
+    @keyframes window-in {
+      from { opacity: 0; transform: translateY(14px) scale(0.985); }
+      to { opacity: 1; transform: translateY(0) scale(1); }
+    }
+    @keyframes blink { 0%, 48% { opacity: 1; } 49%, 100% { opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) {
+      .window-shell { opacity: 1; animation: none; }
+      .cursor { animation: none; }
+    }
+  </style>
+
+  <defs>
+    <filter id="window-shadow" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="7" stdDeviation="8" flood-color="#000000" flood-opacity="0.36"/>
+    </filter>
+  </defs>
+
+  <g class="window-shell">
+  <rect x="10" y="10" width="1030" height="600" rx="16" fill="#07090c" stroke="#343840" stroke-width="2" filter="url(#window-shadow)"/>
+  <path d="M26 10h998a16 16 0 0 1 16 16v26H10V26a16 16 0 0 1 16-16Z" fill="#14161a"/>
+  <line x1="10" y1="52" x2="1040" y2="52" stroke="#343840"/>
+
+  <circle cx="33" cy="31" r="6" fill="#ff5f57"/>
+  <circle cx="53" cy="31" r="6" fill="#febc2e"/>
+  <circle cx="73" cy="31" r="6" fill="#28c840"/>
+  <text x="525" y="36" text-anchor="middle" class="mono window-title">themgoncalves@control-plane - zsh</text>
+
+  <text x="30" y="78" class="mono"><tspan class="prompt">$ </tspan><tspan class="command">themgoncalves profile --status</tspan></text>
+
+  <text x="30" y="128" class="display brand">MARCOS</text>
+  <text x="220" y="128" class="display brand brand-bold">SOUZA</text>
+  <text x="32" y="157" class="display tagline">ENGINEERING LEADERSHIP / SOFTWARE ARCHITECTURE / DELIVERY AT SCALE</text>
+  <text x="30" y="178" class="mono rule">--------------------------------------------------------------------------------------------------------------</text>
+
+  <text x="30" y="208" class="display section">PROFILE</text>
+  <text x="48" y="238" class="mono"><tspan class="key">ROLE          </tspan><tspan class="value">Engineering Leader / Software Architect</tspan></text>
+  <text x="48" y="263" class="mono"><tspan class="key">EXPERIENCE    </tspan><tspan class="value">16+ years</tspan></text>
+  <text x="48" y="288" class="mono"><tspan class="key">SCOPE         </tspan><tspan class="value">33+ engineers / Europe / USA / Brazil</tspan></text>
+
+  <text x="30" y="326" class="display section">TRACK RECORD</text>
+  <text x="48" y="365" class="display metric">99.99%</text>
+  <text x="48" y="390" class="display metric-label">PLATFORM UPTIME</text>
+  <text x="282" y="365" class="display metric">92%+</text>
+  <text x="282" y="390" class="display metric-label">ON-TIME DELIVERY</text>
+  <text x="548" y="365" class="display metric"><tspan>4+</tspan><tspan class="metric-unit"> / MONTH</tspan></text>
+  <text x="548" y="390" class="display metric-label">BUSINESS-CRITICAL RELEASES</text>
+  <text x="820" y="365" class="display metric">95%+</text>
+  <text x="820" y="390" class="display metric-label">TEAM RETENTION</text>
+
+  <text x="30" y="430" class="mono rule">--------------------------------------------------------------------------------------------------------------</text>
+  <text x="30" y="462" class="display section">CURRENT</text>
+  <text x="48" y="492" class="mono"><tspan class="key">BUILDING      </tspan><tspan class="value">Overctrl / The Cookbook</tspan></text>
+  <text x="48" y="517" class="mono"><tspan class="key">FOCUS         </tspan><tspan class="value">Platform evolution / Distributed systems / Engineering operations</tspan></text>
+  <text x="48" y="542" class="mono"><tspan class="key">PREPARING     </tspan><tspan class="value">CompTIA Security+</tspan></text>
+
+  <text x="30" y="574" class="display status">STATUS / OPERATIONAL / ITERATING</text>
+  <text x="30" y="598" class="mono"><tspan class="prompt">$ </tspan></text>
+  <rect x="48" y="584" width="9" height="17" fill="#f4f4f6" class="cursor"/>
+  </g>
+</svg>
