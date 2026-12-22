@@ -1,4 +1,8 @@
-<img alt="Marcos G. Souza, Engineering Leader and Software Architect with a track record of reliable delivery and team leadership" src="./resources/themgoncalves-cli.svg" width="100%">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./resources/themgoncalves-cli-light.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./resources/themgoncalves-cli.svg">
+  <img alt="Marcos G. Souza, Engineering Leader and Software Architect with a track record of reliable delivery and team leadership" src="./resources/themgoncalves-cli.svg" width="100%">
+</picture>
 
 <p align="center">
   <strong>I build and scale engineering teams that deliver reliably while staying technically strong.</strong>

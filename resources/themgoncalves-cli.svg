@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="1050" height="620" viewBox="0 0 1050 620" role="img" aria-labelledby="title description">
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="650" viewBox="0 0 1080 650" role="img" aria-labelledby="title description">
   <title id="title">Marcos G. Souza engineering control plane</title>
   <desc id="description">A monochrome terminal window showing the CLI profile of Marcos G. Souza, Engineering Leader and Software Architect. It summarizes his experience, organizational scope, delivery impact, current projects, and CompTIA Security+ preparation.</desc>
 
@@ -46,10 +46,11 @@
 
   <defs>
     <filter id="window-shadow" x="-10%" y="-10%" width="120%" height="125%">
-      <feDropShadow dx="0" dy="7" stdDeviation="8" flood-color="#000000" flood-opacity="0.36"/>
+      <feDropShadow dx="0" dy="7" stdDeviation="6" flood-color="#000000" flood-opacity="0.36"/>
     </filter>
   </defs>
 
+  <g transform="translate(15 10)">
   <g class="window-shell">
   <rect x="10" y="10" width="1030" height="600" rx="16" fill="#07090c" stroke="#343840" stroke-width="2" filter="url(#window-shadow)"/>
   <path d="M26 10h998a16 16 0 0 1 16 16v26H10V26a16 16 0 0 1 16-16Z" fill="#14161a"/>
@@ -91,5 +92,6 @@
   <text x="30" y="574" class="display status">STATUS / OPERATIONAL / ITERATING</text>
   <text x="30" y="598" class="mono"><tspan class="prompt">$ </tspan></text>
   <rect x="48" y="584" width="9" height="17" fill="#f4f4f6" class="cursor"/>
+  </g>
   </g>
 </svg>
